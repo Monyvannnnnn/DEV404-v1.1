@@ -1,0 +1,15 @@
+{
+  "name": "dev404-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "zsh ./scripts/dev.sh",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "cd backend && node ./local-generate-server.mjs",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run test",
+    "lint": "npm --prefix frontend run lint",
+    "preview": "npm --prefix frontend run preview",
+    "backend:serve": "cd backend && node ./local-generate-server.mjs",
+    "backend:deploy": "cd backend && supabase functions deploy generate-code"
+  }
+}

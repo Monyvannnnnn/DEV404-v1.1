@@ -1,0 +1,31 @@
+<svg width="640" height="180" viewBox="0 0 640 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="24" x2="610" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#071A2A"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="160" y1="56" x2="430" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="74" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="640" height="180" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_1_2"/>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="616" height="156" rx="28" fill="url(#bg)"/>
+  <rect x="36" y="36" width="86" height="86" rx="24" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <g filter="url(#glow)">
+    <path d="M62 58H80C97.6731 58 112 72.3269 112 90C112 107.673 97.6731 122 80 122H62V58ZM80 106C88.8366 106 96 98.8366 96 90C96 81.1634 88.8366 74 80 74H78V106H80Z" fill="#E2E8F0"/>
+  </g>
+  <text x="154" y="86" fill="url(#brand)" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="10">DEV404</text>
+  <rect x="445" y="57" width="74" height="32" rx="16" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="465" y="78" fill="url(#badge)" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">AI</text>
+  <text x="156" y="116" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="6">CREATIVE CODE LAB</text>
+</svg>
